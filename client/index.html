@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="form">
+        <input type="text" id="path" placeholder="path...">
+        <select id="metod">
+            <option value="GET">GET</option>
+            <option value="PATCH">PATCH</option>
+            <option value="DELETE">DELETE</option>
+            <option value="POST">POST</option>
+        </select>
+        <textarea placeholder="json..." id="obj"></textarea>
+        <input type="text" id="id" placeholder="id...">
+        <button id="submit">submit</button>
+    </div>
+    <div class="blocks">
+        <div class="block" id="1">
+            <span>name</span>
+            <span>team</span>
+            <span>rating</span>
+            <span>wins</span>
+            <span>losses</span>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
